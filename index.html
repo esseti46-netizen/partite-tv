@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <meta name="theme-color" content="#101522">
+  <title>Partite TV</title>
+  <style>
+    html, body { margin:0; width:100%; height:100%; background:#101522; color:#fff;
+      font-family:Arial,sans-serif; }
+    body { display:flex; align-items:center; justify-content:center; }
+    main { text-align:center; padding:32px; }
+    .mark { font-size:64px; margin-bottom:16px; }
+    h1 { font-size:34px; margin:0 0 12px; }
+    p { font-size:20px; color:#c7cfdd; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="mark">▶</div>
+    <h1>Partite TV</h1>
+    <p>Apertura di Partite.cc…</p>
+  </main>
+  <script>
+    // Apre il sito direttamente nell'ambiente Web App Tizen.
+    // Se il sito non è raggiungibile, resta visibile la schermata di avvio.
+    setTimeout(function () {
+      window.location.replace("https://partite.cc/");
+    }, 500);
+  </script>
+</body>
+</html>
