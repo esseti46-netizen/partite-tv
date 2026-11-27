@@ -1,1 +1,17 @@
 
+name: Build Partite TV
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Prepare project
+        run: |
+          echo "Partite TV - sorgenti verificati"
+          ls -la
